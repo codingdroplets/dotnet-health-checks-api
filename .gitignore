@@ -1,0 +1,16 @@
+## .NET Core
+*.user
+*.userosscache
+*.sln.docstates
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.suo
+*.pdb
+.vs/
+_ReSharper*/
+TestResults/
+.idea/
+*.swp
+*.DS_Store
